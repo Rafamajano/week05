@@ -1,0 +1,14 @@
+/Users/rafamajano/Documents/CSE210/MindfulnessProgram/bin/Debug/net8.0/MindfulnessProgram
+/Users/rafamajano/Documents/CSE210/MindfulnessProgram/bin/Debug/net8.0/MindfulnessProgram.deps.json
+/Users/rafamajano/Documents/CSE210/MindfulnessProgram/bin/Debug/net8.0/MindfulnessProgram.runtimeconfig.json
+/Users/rafamajano/Documents/CSE210/MindfulnessProgram/bin/Debug/net8.0/MindfulnessProgram.dll
+/Users/rafamajano/Documents/CSE210/MindfulnessProgram/bin/Debug/net8.0/MindfulnessProgram.pdb
+/Users/rafamajano/Documents/CSE210/MindfulnessProgram/obj/Debug/net8.0/MindfulnessProgram.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rafamajano/Documents/CSE210/MindfulnessProgram/obj/Debug/net8.0/MindfulnessProgram.AssemblyInfoInputs.cache
+/Users/rafamajano/Documents/CSE210/MindfulnessProgram/obj/Debug/net8.0/MindfulnessProgram.AssemblyInfo.cs
+/Users/rafamajano/Documents/CSE210/MindfulnessProgram/obj/Debug/net8.0/MindfulnessProgram.csproj.CoreCompileInputs.cache
+/Users/rafamajano/Documents/CSE210/MindfulnessProgram/obj/Debug/net8.0/MindfulnessProgram.dll
+/Users/rafamajano/Documents/CSE210/MindfulnessProgram/obj/Debug/net8.0/refint/MindfulnessProgram.dll
+/Users/rafamajano/Documents/CSE210/MindfulnessProgram/obj/Debug/net8.0/MindfulnessProgram.pdb
+/Users/rafamajano/Documents/CSE210/MindfulnessProgram/obj/Debug/net8.0/MindfulnessProgram.genruntimeconfig.cache
+/Users/rafamajano/Documents/CSE210/MindfulnessProgram/obj/Debug/net8.0/ref/MindfulnessProgram.dll
